@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/logo_dark.png" alt="原辰温颜 YCVIN" width="120" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo_light.png">
+    <img src="./assets/logo_dark.png" alt="原辰温颜 YCVIN" width="120" />
+  </picture>
 </p>
 
 <h1 align="center">原辰温颜 YCVIN</h1>
