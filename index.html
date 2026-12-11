@@ -761,10 +761,10 @@ function renderOverview() {
         <div class="tx"><div class="c">BRANCH 0${i + 1}</div><div class="n">${esc(b.name)}</div><div class="a">${meta}</div></div></div>`;
   };
   const space = [
-    ["c382", "资质墙", "海州院 · 厂商授权展示"],
-    ["c407", "前台", "海州院 · 一层接待"],
-    ["c409", "走廊", "海州院 · 诊疗动线"],
-    ["rest", "休息区", "海州院 · 客户休息区"],
+    ["assets/thumbs/c382_env.jpg", "资质墙", "海州院 · 厂商授权展示"],
+    ["assets/thumbs/c407_env.jpg", "前台", "海州院 · 一层接待"],
+    ["assets/thumbs/c409_env.jpg", "走廊", "海州院 · 诊疗动线"],
+    ["assets/wide/rest.jpg", "休息区", "海州院 · 客户休息区"],
   ];
   $("#v-overview").innerHTML = `
     <div class="masthead">
@@ -804,8 +804,8 @@ function renderOverview() {
         <div><div class="eb">THE SPACE</div><h2>院内</h2></div>
         <p>面诊、检测、治疗、休息分区独立，治疗室按设备类型分开。</p>
       </div>
-      <div class="fig3">${space.map(([id, tag, cap]) => `
-        <figure class="fig"><div class="im"><img src="${id==='rest'?'assets/wide/rest.jpg':'assets/thumbs/'+id+'_env.jpg'}" alt="${esc(cap)}"></div>
+      <div class="fig3">${space.map(([src, tag, cap]) => `
+        <figure class="fig"><div class="im"><img src="${src}" alt="${esc(cap)}"></div>
         <div class="cap"><em>${esc(tag)}</em>${esc(cap)}</div></figure>`).join("")}</div>
     </section>
   `;
@@ -920,9 +920,9 @@ const MAIN = [
 ];
 function renderAdvantages() {
   const space = [
-    ["c384", "接待", "东海院 · 前台"],
-    ["c387", "走廊", "东海院 · 诊疗动线"],
-    ["c389", "诊室", "东海院 · 面诊间"],
+    ["assets/thumbs/c384_env.jpg", "接待", "东海院 · 前台"],
+    ["assets/thumbs/c387_env.jpg", "走廊", "东海院 · 诊疗动线"],
+    ["assets/thumbs/c389_env.jpg", "诊室", "东海院 · 面诊间"],
   ];
   $("#v-advantages").innerHTML = `
     <h1><span class="n">BRAND</span>品牌与优势</h1>
@@ -955,8 +955,8 @@ function renderAdvantages() {
     <section class="sec">
       <div class="sec-h"><div><div class="eb">THE SPACE</div><h2>院内</h2></div>
         <p>接待、面诊、治疗、休息分区独立。</p></div>
-      <div class="fig3">${space.map(([id, tag, cap]) => `
-        <figure class="fig"><div class="im"><img src="assets/thumbs/${id}_env.jpg" alt="${esc(cap)}"></div>
+      <div class="fig3">${space.map(([src, tag, cap]) => `
+        <figure class="fig"><div class="im"><img src="${src}" alt="${esc(cap)}"></div>
         <div class="cap"><em>${esc(tag)}</em>${esc(cap)}</div></figure>`).join("")}</div>
     </section>
 
