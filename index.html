@@ -299,14 +299,14 @@ mark{background:#EBDCB8;color:inherit;padding:0 1px;border-radius:2px}
 .nums b{display:block;font:600 30px/1 "Songti SC",serif;letter-spacing:1px;color:#3A322A;margin-bottom:9px}
 .nums span{font-size:11px;color:var(--ink3);letter-spacing:1px}
 
-.big3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.bcard{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px;background:#E4DCCE;cursor:pointer}
+.big3{display:grid;grid-template-columns:1fr;gap:16px}
+.bcard{position:relative;aspect-ratio:2/1;overflow:hidden;border-radius:4px;background:#E4DCCE;cursor:pointer}
 .bcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s ease}
-.bcard:hover img{transform:scale(1.05)}
-.bcard .g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 42%,rgba(22,18,14,.74) 100%)}
-.bcard .tx{position:absolute;left:22px;right:22px;bottom:20px;color:#F6F1E7}
+.bcard:hover img{transform:scale(1.03)}
+.bcard .g{position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,18,14,.74) 0%,rgba(22,18,14,0) 46%),linear-gradient(90deg,rgba(22,18,14,.5) 0%,rgba(22,18,14,0) 40%)}
+.bcard .tx{position:absolute;left:26px;right:26px;bottom:22px;color:#F6F1E7}
 .bcard .tx .c{font-size:9.5px;letter-spacing:3px;opacity:.62;margin-bottom:8px}
-.bcard .tx .n{font:600 19px/1.4 "Songti SC",serif;letter-spacing:2px}
+.bcard .tx .n{font:600 21px/1.4 "Songti SC",serif;letter-spacing:2px}
 .bcard .tx .a{font-size:11.5px;opacity:.78;margin-top:7px;line-height:1.7}
 
 .rail{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
@@ -545,7 +545,7 @@ h1{font-size:37px;letter-spacing:4px}
   <nav id="nav"></nav>
   <div class="side-foot">
     数据更新至 2026-12-11<br>
-    图片 361 张 · 事实 3 条<br>
+    图片 349 张 · 事实 3 条<br>
     更新 2026-12-11
   </div>
 </aside>
@@ -627,7 +627,7 @@ h1{font-size:37px;letter-spacing:4px}
 </div>
 
 <script>
-const KB = {"branches":[{"id":"hz","city":"连云港·海州","name":"海州院","company":"连云港原辰医疗美容有限公司","founded":"2021-08-23","addr":"连云港市海州区科苑路 9 号东盐河美食水岸项目 1-1 号楼","scope":"医疗美容科（美容外科、美容皮肤科），门诊服务","authority":"海州区卫生健康委员会","filingDate":"2025-05-16","phone":"0518-85158886","hours":"10:00–19:30","status":"在营","imgs":["assets/thumbs/c399_env.jpg","assets/thumbs/c400_env.jpg","assets/thumbs/c410_env.jpg"],"filingName":"原辰整形医疗美容诊所"},{"id":"dh","city":"连云港·东海","name":"东海院","company":"连云港初辰医疗美容有限公司","founded":"2023-03-30","addr":"连云港市东海县牛山镇中堤路 1 号御湖豪庭 1-101 铺","scope":"医疗美容科（美容外科），门诊服务","authority":"东海县卫生健康委员会","filingDate":"2023-11-07","phone":"0518-85518886","hours":"09:00–18:30","status":"在营","imgs":["assets/thumbs/c386_env.jpg","assets/thumbs/c382_env.jpg","assets/thumbs/c383_env.jpg"],"filingName":"牛山医疗美容诊所"},{"id":"xz","city":"徐州","name":"徐州院（筹建中）","company":"徐州原晨温颜医疗美容有限公司","founded":"2026-04-30","addr":"徐州市鼓楼区（筹建中，不接诊）","scope":"—","authority":"—","filingDate":"—","phone":"—","hours":"—","status":"筹建中","imgs":["assets/thumbs/c398_env.jpg"],"filingName":"未见执业许可或备案"}],"doctors":[{"id":"lcy","name":"李晨阳","en":"Dr. Li","title":"美容外科主诊医师","img":"assets/doctors/lcy.jpg"},{"id":"ydx","name":"杨东旭","en":"Dr. Yang","title":"美容外科主诊医师","img":"assets/doctors/ydx.jpg"},{"id":"lz","name":"李政翰","en":"Dr. Li","title":"美容外科主诊医师","img":"assets/doctors/lz.jpg"},{"id":"yhm","name":"姚海明","en":"Dr. Yao","title":"美容外科主诊医师","img":"assets/doctors/yhm.jpg"},{"id":"smh","name":"孙明辉","en":"Dr. Sun","title":"美容外科主诊医师","img":"assets/doctors/smh.jpg"},{"id":"mjj","name":"苗娇娇","en":"Dr. Miao","title":"美容皮肤科执业医师","img":"assets/doctors/mjj.jpg"},{"id":"tsj","name":"唐颂杰","en":"Dr. Tang","title":"美容皮肤科执业医师","img":"assets/doctors/tsj.jpg"},{"id":"yp","name":"杨盼","en":"Dr. Yang","title":"美容外科主诊医师","img":"assets/doctors/yp.jpg"},{"id":"cdd","name":"陈丹丹","en":"Dr. Chen","title":"美容皮肤科执业医师","img":"assets/doctors/cdd.jpg"}],"team":{"img":"assets/team.jpg","members":["李晨阳 Dr. Li","杨东旭 Dr. Yang","李政翰 Dr. Li","姚海明 Dr. Yao","孙明辉 Dr. Sun","苗娇娇 Dr. Miao","唐颂杰 Dr. Tang","杨盼 Dr. Yang","陈丹丹 Dr. Chen"]},"devices":[{"id":"titisheng","no":1,"short":"钛提升","official":"Alma Soprano Titanium Special Edition","brand":"飞顿 Alma・以色列","reg":"待与院内实物型号核对（Soprano 系列进口注册）","status":"在院","note":"按实际方案配置","layer":"毛囊与表皮（激光）","tech":"755 / 810 / 1064nm 三波长半导体激光；STACK、SHR 两种模式；具体作用层次与适用范围以该型号注册证及说明书为准；治疗头持续冰点冷却","part":"以注册证及说明书为准","course":"次数与间隔由医生按皮肤反应确定","level":"第三方","imgs":["assets/thumbs/c022_equip.jpg"]},{"id":"onda","no":2,"short":"onda","official":"DEKA ONDA PRO 超微波","brand":"DEKA・意大利","reg":"待与院内实物型号核对（射频类进口注册）","status":"在院","note":"按实际方案配置","layer":"脂肪层","tech":"2.45GHz 微波能量（Coolwaves）作用于皮下脂肪层","part":"以注册证及说明书为准","course":"按疗程进行，具体次数依部位与脂肪厚度评估","level":"第三方","imgs":["assets/thumbs/c001_equip.jpg","assets/thumbs/c002_equip.jpg","assets/thumbs/c003_equip.jpg","assets/thumbs/c004_equip.jpg"]},{"id":"heiyao","no":3,"short":"黑曜黄金微针","official":"SYLFIRM X 黑曜双波射频微针","brand":"VIOL・韩国（四环医药代理）","reg":"国械注进 20243090144（射频治疗仪）","status":"已核","note":"按实际方案配置","layer":"真皮层","tech":"微针物理刺激 + 射频能量；连续波与脉冲波双波模式","part":"面部、颈部、眼周","course":"次数与间隔由医生按皮肤反应确定","level":"第三方","imgs":["assets/thumbs/c025_equip.jpg","assets/thumbs/c026_equip.jpg","assets/thumbs/c027_equip.jpg"]},{"id":"csyw","no":4,"short":"超声王","official":"尖峰之星超声王（矩阵式聚焦超声治疗仪）","brand":"尖峰医疗・湖南","reg":"湘械注准 20222090919（超声治疗仪）","status":"已核","note":"按实际方案配置","layer":"筋膜层","tech":"8D 矩阵刀头约 300 个能量点网状输出；VMAX 滑动炮头用于眼周、唇周、下颌缘；治疗深度按治疗头规格选择，具体以注册证及说明书为准；智能温控","part":"以注册证及说明书为准","course":"次数由医生按部位与皮肤状态确定","level":"第三方","imgs":["assets/thumbs/c015_equip.jpg","assets/thumbs/c016_equip.jpg","assets/thumbs/c017_equip.jpg","assets/thumbs/c018_equip.jpg"]},{"id":"heijin","no":5,"short":"黑金超光子","official":"Alma Harmony XL PRO DPL 超光子","brand":"飞顿 Alma・以色列","reg":"国械注进 20143095102（Harmony 系列）","status":"在院","note":"按实际方案配置","layer":"表皮层","tech":"DPL 窄谱精准脉冲光（500-600nm / 550-650nm）；滑动治疗模式","part":"以注册证及说明书为准","course":"次数与间隔由医生按皮肤反应确定","level":"第三方","imgs":["assets/thumbs/c028_equip.jpg"]},{"id":"hfx","no":6,"short":"海菲秀","official":"HydraFacial（Edge 塔式系统）","brand":"HydraFacial・美国","reg":"清洁护理类，监管属性及型号以院内实物与说明书为准","status":"已核","note":"按实际方案配置","layer":"表皮层","tech":"负压涡旋（Vortex-Fusion）清洁毛孔并同步导入精华","part":"面部；常作为其他项目的前置护理","course":"可单次体验，也可按疗程维护","level":"第三方","imgs":["assets/thumbs/c012_equip.jpg"]},{"id":"kusu","no":7,"short":"酷塑","official":"CoolSculpting 冷冻减脂仪（经典版主机）","brand":"艾尔建美学・美国","reg":"国械注进 20163012363（经典版）","status":"已核","note":"按实际方案配置","layer":"脂肪层","tech":"低温使脂肪细胞结晶凋亡，由身体代谢排出","part":"腹部、侧腰、手臂、大腿（面部不做）","course":"属局部塑形，不是减重项目","level":"第三方","imgs":["assets/thumbs/c019_equip.jpg","assets/thumbs/c020_equip.jpg","assets/thumbs/c021_equip.jpg"]},{"id":"rejmj","no":8,"short":"五代热玛吉","official":"Thermage FLX 射频治疗仪（第五代）","brand":"索塔 Solta・美国","reg":"国械注进 20243090033","status":"已核","note":"按实际方案配置","layer":"真皮层","tech":"单极射频；AccuREP 技术逐发调节能量；治疗头带冷却与表皮测温；面部 4.0cm²、眼周 0.25cm² 专用头，一人一头","part":"面部、眼周、身体","course":"次数与间隔由面诊医生按皮肤状态与耐受度确定","level":"第三方","imgs":["assets/thumbs/c007_equip.jpg","assets/thumbs/c008_equip.jpg","assets/thumbs/c009_equip.jpg"]},{"id":"csd","no":9,"short":"超声刀","official":"薇之澜（WithLänder）超声波治疗仪","brand":"南京薇之澜（麦澜德集团）","reg":"苏械注准 20252090332","status":"已核","note":"院内“超声刀”不是进口 Ultherapy","layer":"筋膜层","tech":"聚焦超声；治疗头 DM Plus / D Plus / SM 系列多规格，按部位选深","part":"以注册证及说明书为准","course":"次数由医生按部位与皮肤状态确定","level":"第三方","imgs":["assets/thumbs/c014_equip.jpg"]},{"id":"zscs","no":10,"short":"钻石超塑","official":"INMODE 钻石超塑无创射频平台（Forma + MiniFX / BodyFX）","brand":"盈美特 InMode・以色列","reg":"待与院内实物型号核对（射频类进口注册）","status":"在院","note":"按实际方案配置","layer":"脂肪层","tech":"负压 + 射频热力 + 纳秒级高压脉冲","part":"面部为主，身体部位以注册证为准","course":"次数由医生按部位与反应确定","level":"第三方","imgs":["assets/thumbs/c023_equip.jpg"]},{"id":"pimiao","no":11,"short":"激光调Q","official":"科英 KL-M 系列 Q 开关 Nd:YAG 激光治疗机","brand":"科英激光・吉林","reg":"国械注准 20143092196（1064 祛蓝黑纹刺 / 532 治雀斑）","status":"已核","note":"平扫/全模式；KL-M(S) 支持 900ps 皮秒模式，具体型号以机身铭牌为准","layer":"表皮与真皮浅层","tech":"双波长 Q 开关 Nd:YAG 激光；KL-M(S) 含 900ps 皮秒与纳秒模式，具体以注册证及机身铭牌为准","part":"面部","course":"间隔由医生按斑点类型与反应确定","level":"第三方","imgs":["assets/thumbs/c013_equip.jpg"]},{"id":"hnc","no":12,"short":"黄金微针伊诺锶","official":"SWINUS 伊诺锶黄金射频微针","brand":"锶为智造・山西","reg":"晋械注准 20232010020（高频电灼仪）","status":"已核","note":"按实际方案配置","layer":"真皮层","tech":"黄金微针 + 射频能量，针体绝缘、尖端释放","part":"面部、颈部、腹部（妊娠纹）","course":"间隔由医生按恢复情况确定","level":"第三方","imgs":["assets/thumbs/c024_equip.jpg"]},{"id":"mjxf","no":13,"short":"美际 3D 皮肤分析仪","official":"Meiji Xiaotu 3D Pro 皮肤分析仪（美际 3D）","brand":"美际 MEIJI・杭州小肤科技","reg":"待与院内实物型号核对（皮肤检测类国产注册）","status":"在院","note":"到院流程第一步的检测建档由它完成","layer":"检测","tech":"3D 面部扫描建模 + 多光谱影像（自然光、偏振光、紫外线、红区、棕区等）；3D 人脸模型可旋转缩放，影像与报告可在多终端查看；像素与影像模式数量以院内设备铭牌及说明书为准","part":"面部检测","course":"到院流程第一步，是否单独收费以院区公示为准","level":"企业提供","imgs":["assets/thumbs/mjxf_3d.jpg"]}],"products":[{"id":"p05","name":"海魅月白 1.0ml","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c077_equip.jpg"]},{"id":"p50","name":"海魅月白 2.0ml","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c078_equip.jpg"]},{"id":"p06","name":"海魅","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c074_equip.jpg","assets/thumbs/c075_equip.jpg","assets/thumbs/c076_equip.jpg"]},{"id":"p07","name":"姣兰 adore","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c060_equip.jpg"]},{"id":"p08","name":"姣兰 oral","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c069_equip.jpg"]},{"id":"p09","name":"姣兰 Vline","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c503_equip.jpg"]},{"id":"p51","name":"乔雅登丰颜 VOLUMA","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c033_equip.jpg"]},{"id":"p52","name":"乔雅登缇颜 VOLIFT","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c034_equip.jpg"]},{"id":"p53","name":"乔雅登盈致 ULTRA XC","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c035_equip.jpg"]},{"id":"p54","name":"乔雅登质颜 VOLBELLA","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c036_equip.jpg"]},{"id":"p55","name":"乔雅登越致 ULTRA PLUS XC","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c037_equip.jpg"]},{"id":"p56","name":"乔雅登朔颜 VOLUX","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c504_equip.jpg"]},{"id":"p12","name":"瑞蓝·唯瑅","brand":"高德美","cat":"玻尿酸","imgs":["assets/thumbs/c083_equip.jpg"]},{"id":"p40","name":"摩缇·雅","brand":"—","cat":"玻尿酸","imgs":["assets/thumbs/c067_equip.jpg"]},{"id":"p10","name":"姣魅","brand":"昊海","cat":"胶原","imgs":["assets/thumbs/c061_equip.jpg"]},{"id":"p16","name":"薇旖美","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c093_equip.jpg"]},{"id":"p57","name":"薇旖美 ColNet","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c131_equip.jpg","assets/thumbs/c130_equip.jpg","assets/thumbs/c133_equip.jpg"]},{"id":"p58","name":"薇旖美 ColPlus 冻干粉","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c134_equip.jpg","assets/thumbs/c135_equip.jpg"]},{"id":"p59","name":"薇旖美 ColPlus 冻干纤维","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c138_equip.jpg","assets/thumbs/c139_equip.jpg"]},{"id":"p60","name":"薇旖美 ColPlus 溶液","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c136_equip.jpg","assets/thumbs/c137_equip.jpg"]},{"id":"p61","name":"薇旖美 3型+17型","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c141_equip.jpg"]},{"id":"p21","name":"珂芮绮 CRYSTIQUE","brand":"珂瑞康","cat":"胶原","imgs":["assets/thumbs/c081_equip.jpg","assets/thumbs/c082_equip.jpg"]},{"id":"p25","name":"弗缦 0.5ml","brand":"—","cat":"胶原","imgs":["assets/thumbs/c062_equip.jpg"]},{"id":"p62","name":"弗缦 1.0ml","brand":"—","cat":"胶原","imgs":["assets/thumbs/c509_equip.jpg"]},{"id":"p63","name":"弗缦 Pro 0.5ml","brand":"—","cat":"胶原","imgs":["assets/thumbs/c063_equip.jpg"]},{"id":"p33","name":"可丽金","brand":"—","cat":"胶原","imgs":["assets/thumbs/c046_equip.jpg"]},{"id":"p42","name":"悦白之几","brand":"—","cat":"胶原","imgs":["assets/thumbs/c066_equip.jpg"]},{"id":"p17","name":"塑妍萃 Sculptra","brand":"高德美","cat":"再生","imgs":["assets/thumbs/c054_equip.jpg"]},{"id":"p18","name":"如生熊猫","brand":"爱美客","cat":"再生","imgs":["assets/thumbs/c057_equip.jpg"]},{"id":"p19","name":"嗗科拉","brand":"爱美客","cat":"再生","imgs":["assets/thumbs/c127_equip.jpg","assets/thumbs/c128_equip.jpg","assets/thumbs/c129_equip.jpg"]},{"id":"p20","name":"蓉芷","brand":"MINOVA","cat":"再生","imgs":["assets/thumbs/c092_equip.jpg"]},{"id":"p22","name":"回颜臻","brand":"渼颜空间/四环","cat":"再生","imgs":["assets/thumbs/c052_equip.jpg"]},{"id":"p23","name":"斯弗妍","brand":"渼颜空间/四环","cat":"再生","imgs":["assets/thumbs/c068_equip.jpg"]},{"id":"p27","name":"臻爱灵塑","brand":"俪臻美学 AestheFill","cat":"再生","imgs":["assets/thumbs/c086_equip.jpg"]},{"id":"p49","name":"臻爱塑菲","brand":"俪臻美学 AestheFill","cat":"再生","imgs":["assets/thumbs/c502_equip.jpg"]},{"id":"p35","name":"优法兰","brand":"—","cat":"再生","imgs":["assets/thumbs/c041_equip.jpg"]},{"id":"p47","name":"海魅云境","brand":"昊海","cat":"再生","imgs":["assets/thumbs/c038_equip.jpg"]},{"id":"p48","name":"悦雅颜","brand":"乐普医疗","cat":"再生","imgs":["assets/thumbs/c501_equip.jpg"]},{"id":"p13","name":"嗨体 1.0","brand":"爱美客","cat":"水光","imgs":["assets/thumbs/c050_equip.jpg"]},{"id":"p64","name":"嗨体 1.5","brand":"爱美客","cat":"颈纹","imgs":["assets/thumbs/c049_equip.jpg","assets/thumbs/c048_equip.jpg"]},{"id":"p65","name":"嗨体 2.5","brand":"爱美客","cat":"水光","imgs":["assets/thumbs/c051_equip.jpg"]},{"id":"p66","name":"嗨体 1.5+2.5 组合装","brand":"爱美客","cat":"水光","imgs":["assets/thumbs/c029_equip.jpg"]},{"id":"p14","name":"润致·缇透","brand":"华熙生物","cat":"水光","imgs":["assets/thumbs/c030_equip.jpg"]},{"id":"p67","name":"润致娃娃针","brand":"华熙生物","cat":"水光","imgs":["assets/thumbs/c080_equip.jpg"]},{"id":"p15","name":"润百颜·玻玻","brand":"华熙生物","cat":"水光","imgs":["assets/thumbs/c079_equip.jpg"]},{"id":"p28","name":"思伊美·清若","brand":"—","cat":"水光","imgs":["assets/thumbs/c065_equip.jpg"]},{"id":"p32","name":"普丽兰 三文鱼","brand":"—","cat":"水光","imgs":["assets/thumbs/c070_equip.jpg"]},{"id":"p34","name":"优斐斯 高光瓶","brand":"—","cat":"水光","imgs":["assets/thumbs/c040_equip.jpg"]},{"id":"p39","name":"冭活泡泡","brand":"—","cat":"水光","imgs":["assets/thumbs/c044_equip.jpg"]},{"id":"p44","name":"英诺小棕瓶","brand":"—","cat":"水光","imgs":["assets/thumbs/c091_equip.jpg"]},{"id":"p45","name":"飞特白","brand":"斯伯舒","cat":"水光","imgs":["assets/thumbs/c098_equip.jpg","assets/thumbs/c099_equip.jpg","assets/thumbs/c100_equip.jpg"]},{"id":"p46","name":"痘可妤","brand":"斯伯舒","cat":"水光","imgs":["assets/thumbs/c085_equip.jpg"]},{"id":"p29","name":"格格针","brand":"华熙生物","cat":"颈纹","imgs":["assets/thumbs/c073_equip.jpg"]},{"id":"p68","name":"格格熨纹针","brand":"华熙生物","cat":"颈纹","imgs":["assets/thumbs/c072_equip.jpg"]},{"id":"p36","name":"芙清 乳酸","brand":"—","cat":"刷酸","imgs":["assets/thumbs/c089_equip.jpg"]},{"id":"p37","name":"博乐达 水杨酸","brand":"—","cat":"刷酸","imgs":["assets/thumbs/c045_equip.jpg"]},{"id":"p38","name":"迪马斯提 牛奶酸","brand":"—","cat":"刷酸","imgs":["assets/thumbs/c097_equip.jpg"]}],"plaques":[{"id":"pl02","no":2,"name":"乔雅登® 骨相美学示范中心 2026 年度","owner":"艾尔建美学授予","issuer":"艾尔建美学","date":"2026.04–2027.04","img":"assets/thumbs/c348_plaque.jpg"},{"id":"pl06","no":6,"name":"昊海医美·苏北深度战略合作伙伴","owner":"连云港原辰医疗美容有限公司","issuer":"上海昊海生物","date":"—","img":"assets/thumbs/c354_plaque.jpg"},{"id":"pl07","no":7,"name":"华熙生物·苏北深度战略合作伙伴","owner":"连云港原辰医疗美容有限公司","issuer":"华熙生物","date":"—","img":"assets/thumbs/c355_plaque.jpg"},{"id":"pl10","no":10,"name":"HARMONY XL 品质黑金共建机构","owner":"连云港原辰医疗美容有限公司","issuer":"Alma 飞顿","date":"2026 年度","img":"assets/thumbs/c359_plaque.jpg"},{"id":"pl17","no":17,"name":"美际 BD 数字化影像诊所示范中心","owner":"连云港原辰医疗美容","issuer":"美际 BD","date":"—","img":"assets/thumbs/c373_plaque.jpg"},{"id":"pl18","no":18,"name":"嗗科拉品牌联盟会员单位 2026","owner":"连云港原辰温颜医疗美容","issuer":"爱美客","date":"2026","img":"assets/thumbs/c374_plaque.jpg"},{"id":"pl19","no":19,"name":"超体新型鼻假体指定临床应用机构","owner":"连云港原辰整形医疗美容","issuer":"大族三维/挚颜","date":"—","img":"assets/thumbs/c375_plaque.jpg"}],"auths":[],"projects":[{"id":"s01","name":"奇迹热超","cat":"光电联合"},{"id":"s02","name":"热玛吉","cat":"射频紧致"},{"id":"s03","name":"超声刀","cat":"超声提升"},{"id":"s04","name":"钛提升+黑金超光子","cat":"光电联合"},{"id":"s05","name":"钛提升三波长","cat":"光电联合"},{"id":"s06","name":"奇迹童颜水光","cat":"水光"},{"id":"s07","name":"黄金微针","cat":"射频微针"},{"id":"s08","name":"超声王","cat":"超声"},{"id":"s09","name":"黑曜双波","cat":"射频微针"},{"id":"s10","name":"黑金超光子全模式","cat":"光子"},{"id":"s11","name":"海菲秀鎏金三部曲","cat":"清洁"},{"id":"s12","name":"冰川清洁护理","cat":"清洁"},{"id":"s13","name":"柔光丝滑脱毛","cat":"脱毛+光子"},{"id":"s14","name":"中胚层治疗","cat":"水光"},{"id":"s15","name":"激光调Q","cat":"激光"},{"id":"s16","name":"钻石超塑","cat":"射频减脂"},{"id":"s17","name":"onda","cat":"微波溶脂"}],"advantages":[],"sopSteps":["卸妆清洁","皮肤检测建档","方案沟通","产品/设备核验","操作","术后护理与复测"],"facts":[],"questions":[],"todos":[],"images":[],"counts":{"img":361,"facts":51,"questions":65},"faq":[]};
+const KB = {"branches":[{"id":"hz","city":"连云港·海州","name":"海州院","company":"连云港原辰医疗美容有限公司","founded":"2021-08-23","addr":"连云港市海州区科苑路 9 号东盐河美食水岸项目 1-1 号楼","scope":"医疗美容科（美容外科、美容皮肤科），门诊服务","authority":"海州区卫生健康委员会","filingDate":"2025-05-16","phone":"0518-85158886","hours":"10:00–19:30","status":"在营","imgs":["assets/thumbs/c399_env.jpg","assets/thumbs/c400_env.jpg","assets/thumbs/c410_env.jpg"],"filingName":"原辰整形医疗美容诊所"},{"id":"dh","city":"连云港·东海","name":"东海院","company":"连云港初辰医疗美容有限公司","founded":"2023-03-30","addr":"连云港市东海县牛山镇中堤路 1 号御湖豪庭 1-101 铺","scope":"医疗美容科（美容外科），门诊服务","authority":"东海县卫生健康委员会","filingDate":"2023-11-07","phone":"0518-85518886","hours":"09:00–18:30","status":"在营","imgs":["assets/thumbs/c386_env.jpg","assets/thumbs/c382_env.jpg","assets/thumbs/c383_env.jpg"],"filingName":"牛山医疗美容诊所"},{"id":"xz","city":"徐州","name":"徐州院（筹建中）","company":"徐州原晨温颜医疗美容有限公司","founded":"2026-04-30","addr":"徐州市鼓楼区（筹建中，不接诊）","scope":"—","authority":"—","filingDate":"—","phone":"—","hours":"—","status":"筹建中","imgs":["assets/thumbs/c398_env.jpg"],"filingName":"未见执业许可或备案"}],"doctors":[{"id":"lcy","name":"李晨阳","en":"Dr. Li","title":"美容外科主诊医师","img":"assets/doctors/lcy.jpg"},{"id":"ydx","name":"杨东旭","en":"Dr. Yang","title":"美容外科主诊医师","img":"assets/doctors/ydx.jpg"},{"id":"lz","name":"李政翰","en":"Dr. Li","title":"美容外科主诊医师","img":"assets/doctors/lz.jpg"},{"id":"yhm","name":"姚海明","en":"Dr. Yao","title":"美容外科主诊医师","img":"assets/doctors/yhm.jpg"},{"id":"smh","name":"孙明辉","en":"Dr. Sun","title":"美容外科主诊医师","img":"assets/doctors/smh.jpg"},{"id":"mjj","name":"苗娇娇","en":"Dr. Miao","title":"美容皮肤科执业医师","img":"assets/doctors/mjj.jpg"},{"id":"tsj","name":"唐颂杰","en":"Dr. Tang","title":"美容皮肤科执业医师","img":"assets/doctors/tsj.jpg"},{"id":"yp","name":"杨盼","en":"Dr. Yang","title":"美容外科主诊医师","img":"assets/doctors/yp.jpg"},{"id":"cdd","name":"陈丹丹","en":"Dr. Chen","title":"美容皮肤科执业医师","img":"assets/doctors/cdd.jpg"}],"team":{"img":"assets/team.jpg","members":["李晨阳 Dr. Li","杨东旭 Dr. Yang","李政翰 Dr. Li","姚海明 Dr. Yao","孙明辉 Dr. Sun","苗娇娇 Dr. Miao","唐颂杰 Dr. Tang","杨盼 Dr. Yang","陈丹丹 Dr. Chen"]},"devices":[{"id":"titisheng","no":1,"short":"钛提升","official":"Alma Soprano Titanium Special Edition","brand":"飞顿 Alma・以色列","reg":"待与院内实物型号核对（Soprano 系列进口注册）","status":"在院","note":"按实际方案配置","layer":"毛囊与表皮（激光）","tech":"755 / 810 / 1064nm 三波长半导体激光；STACK、SHR 两种模式；具体作用层次与适用范围以该型号注册证及说明书为准；治疗头持续冰点冷却","part":"以注册证及说明书为准","course":"次数与间隔由医生按皮肤反应确定","level":"第三方","imgs":["assets/thumbs/c022_equip.jpg"]},{"id":"onda","no":2,"short":"onda","official":"DEKA ONDA PRO 超微波","brand":"DEKA・意大利","reg":"待与院内实物型号核对（射频类进口注册）","status":"在院","note":"按实际方案配置","layer":"脂肪层","tech":"2.45GHz 微波能量（Coolwaves）作用于皮下脂肪层","part":"以注册证及说明书为准","course":"按疗程进行，具体次数依部位与脂肪厚度评估","level":"第三方","imgs":["assets/thumbs/c001_equip.jpg","assets/thumbs/c002_equip.jpg","assets/thumbs/c003_equip.jpg","assets/thumbs/c004_equip.jpg"]},{"id":"heiyao","no":3,"short":"黑曜黄金微针","official":"SYLFIRM X 黑曜双波射频微针","brand":"VIOL・韩国（四环医药代理）","reg":"国械注进 20243090144（射频治疗仪）","status":"已核","note":"按实际方案配置","layer":"真皮层","tech":"微针物理刺激 + 射频能量；连续波与脉冲波双波模式","part":"面部、颈部、眼周","course":"次数与间隔由医生按皮肤反应确定","level":"第三方","imgs":["assets/thumbs/c025_equip.jpg","assets/thumbs/c026_equip.jpg","assets/thumbs/c027_equip.jpg"]},{"id":"csyw","no":4,"short":"超声王","official":"尖峰之星超声王（矩阵式聚焦超声治疗仪）","brand":"尖峰医疗・湖南","reg":"湘械注准 20222090919（超声治疗仪）","status":"已核","note":"按实际方案配置","layer":"筋膜层","tech":"8D 矩阵刀头约 300 个能量点网状输出；VMAX 滑动炮头用于眼周、唇周、下颌缘；治疗深度按治疗头规格选择，具体以注册证及说明书为准；智能温控","part":"以注册证及说明书为准","course":"次数由医生按部位与皮肤状态确定","level":"第三方","imgs":["assets/thumbs/c015_equip.jpg","assets/thumbs/c016_equip.jpg","assets/thumbs/c017_equip.jpg","assets/thumbs/c018_equip.jpg"]},{"id":"heijin","no":5,"short":"黑金超光子","official":"Alma Harmony XL PRO DPL 超光子","brand":"飞顿 Alma・以色列","reg":"国械注进 20143095102（Harmony 系列）","status":"在院","note":"按实际方案配置","layer":"表皮层","tech":"DPL 窄谱精准脉冲光（500-600nm / 550-650nm）；滑动治疗模式","part":"以注册证及说明书为准","course":"次数与间隔由医生按皮肤反应确定","level":"第三方","imgs":["assets/thumbs/c028_equip.jpg"]},{"id":"hfx","no":6,"short":"海菲秀","official":"HydraFacial（Edge 塔式系统）","brand":"HydraFacial・美国","reg":"清洁护理类，监管属性及型号以院内实物与说明书为准","status":"已核","note":"按实际方案配置","layer":"表皮层","tech":"负压涡旋（Vortex-Fusion）清洁毛孔并同步导入精华","part":"面部；常作为其他项目的前置护理","course":"可单次体验，也可按疗程维护","level":"第三方","imgs":["assets/thumbs/c012_equip.jpg"]},{"id":"kusu","no":7,"short":"酷塑","official":"CoolSculpting 冷冻减脂仪（经典版主机）","brand":"艾尔建美学・美国","reg":"国械注进 20163012363（经典版）","status":"已核","note":"按实际方案配置","layer":"脂肪层","tech":"低温使脂肪细胞结晶凋亡，由身体代谢排出","part":"腹部、侧腰、手臂、大腿（面部不做）","course":"属局部塑形，不是减重项目","level":"第三方","imgs":["assets/thumbs/c019_equip.jpg","assets/thumbs/c020_equip.jpg","assets/thumbs/c021_equip.jpg"]},{"id":"rejmj","no":8,"short":"五代热玛吉","official":"Thermage FLX 射频治疗仪（第五代）","brand":"索塔 Solta・美国","reg":"国械注进 20243090033","status":"已核","note":"按实际方案配置","layer":"真皮层","tech":"单极射频；AccuREP 技术逐发调节能量；治疗头带冷却与表皮测温；面部 4.0cm²、眼周 0.25cm² 专用头，一人一头","part":"面部、眼周、身体","course":"次数与间隔由面诊医生按皮肤状态与耐受度确定","level":"第三方","imgs":["assets/thumbs/c007_equip.jpg","assets/thumbs/c008_equip.jpg","assets/thumbs/c009_equip.jpg"]},{"id":"csd","no":9,"short":"超声刀","official":"薇之澜（WithLänder）超声波治疗仪","brand":"南京薇之澜（麦澜德集团）","reg":"苏械注准 20252090332","status":"已核","note":"院内“超声刀”不是进口 Ultherapy","layer":"筋膜层","tech":"聚焦超声；治疗头 DM Plus / D Plus / SM 系列多规格，按部位选深","part":"以注册证及说明书为准","course":"次数由医生按部位与皮肤状态确定","level":"第三方","imgs":["assets/thumbs/c014_equip.jpg"]},{"id":"zscs","no":10,"short":"钻石超塑","official":"INMODE 钻石超塑无创射频平台（Forma + MiniFX / BodyFX）","brand":"盈美特 InMode・以色列","reg":"待与院内实物型号核对（射频类进口注册）","status":"在院","note":"按实际方案配置","layer":"脂肪层","tech":"负压 + 射频热力 + 纳秒级高压脉冲","part":"面部为主，身体部位以注册证为准","course":"次数由医生按部位与反应确定","level":"第三方","imgs":["assets/thumbs/c023_equip.jpg"]},{"id":"pimiao","no":11,"short":"激光调Q","official":"科英 KL-M 系列 Q 开关 Nd:YAG 激光治疗机","brand":"科英激光・吉林","reg":"国械注准 20143092196（1064 祛蓝黑纹刺 / 532 治雀斑）","status":"已核","note":"平扫/全模式；KL-M(S) 支持 900ps 皮秒模式，具体型号以机身铭牌为准","layer":"表皮与真皮浅层","tech":"双波长 Q 开关 Nd:YAG 激光；KL-M(S) 含 900ps 皮秒与纳秒模式，具体以注册证及机身铭牌为准","part":"面部","course":"间隔由医生按斑点类型与反应确定","level":"第三方","imgs":["assets/thumbs/c013_equip.jpg"]},{"id":"hnc","no":12,"short":"黄金微针伊诺锶","official":"SWINUS 伊诺锶黄金射频微针","brand":"锶为智造・山西","reg":"晋械注准 20232010020（高频电灼仪）","status":"已核","note":"按实际方案配置","layer":"真皮层","tech":"黄金微针 + 射频能量，针体绝缘、尖端释放","part":"面部、颈部、腹部（妊娠纹）","course":"间隔由医生按恢复情况确定","level":"第三方","imgs":["assets/thumbs/c024_equip.jpg"]},{"id":"mjxf","no":13,"short":"美际 3D 皮肤分析仪","official":"Meiji Xiaotu 3D Pro 皮肤分析仪（美际 3D）","brand":"美际 MEIJI・杭州小肤科技","reg":"待与院内实物型号核对（皮肤检测类国产注册）","status":"在院","note":"到院流程第一步的检测建档由它完成","layer":"检测","tech":"3D 面部扫描建模 + 多光谱影像（自然光、偏振光、紫外线、红区、棕区等）；3D 人脸模型可旋转缩放，影像与报告可在多终端查看；像素与影像模式数量以院内设备铭牌及说明书为准","part":"面部检测","course":"到院流程第一步，是否单独收费以院区公示为准","level":"企业提供","imgs":["assets/thumbs/mjxf_3d.jpg"]}],"products":[{"id":"p05","name":"海魅月白 1.0ml","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c077_equip.jpg"]},{"id":"p50","name":"海魅月白","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c078_equip.jpg"]},{"id":"p06","name":"海魅","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c074_equip.jpg","assets/thumbs/c075_equip.jpg","assets/thumbs/c076_equip.jpg"]},{"id":"p07","name":"姣兰 adore","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c060_equip.jpg"]},{"id":"p08","name":"姣兰 oral","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c069_equip.jpg"]},{"id":"p09","name":"姣兰 Vline","brand":"昊海","cat":"玻尿酸","imgs":["assets/thumbs/c503_equip.jpg"]},{"id":"p51","name":"乔雅登丰颜 VOLUMA","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c033_equip.jpg"]},{"id":"p53","name":"乔雅登盈致 ULTRA XC","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c035_equip.jpg"]},{"id":"p54","name":"乔雅登质颜 VOLBELLA","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c036_equip.jpg"]},{"id":"p55","name":"乔雅登越致 ULTRA PLUS XC","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c037_equip.jpg"]},{"id":"p56","name":"乔雅登朔颜 VOLUX","brand":"艾尔建","cat":"玻尿酸","imgs":["assets/thumbs/c504_equip.jpg"]},{"id":"p10","name":"姣魅","brand":"昊海","cat":"胶原","imgs":["assets/thumbs/c061_equip.jpg"]},{"id":"p16","name":"薇旖美","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c093_equip.jpg"]},{"id":"p57","name":"薇旖美 ColNet","brand":"锦波生物","cat":"胶原","imgs":["assets/thumbs/c131_equip.jpg","assets/thumbs/c130_equip.jpg","assets/thumbs/c133_equip.jpg"]},{"id":"p63","name":"弗缦 Pro 0.5ml","brand":"—","cat":"胶原","imgs":["assets/thumbs/c063_equip.jpg"]},{"id":"p42","name":"悦白之几","brand":"—","cat":"胶原","imgs":["assets/thumbs/c066_equip.jpg"]},{"id":"p17","name":"塑妍萃 Sculptra","brand":"高德美","cat":"再生","imgs":["assets/thumbs/c054_equip.jpg"]},{"id":"p18","name":"如生熊猫","brand":"爱美客","cat":"再生","imgs":["assets/thumbs/c057_equip.jpg"]},{"id":"p19","name":"嗗科拉","brand":"爱美客","cat":"再生","imgs":["assets/thumbs/c127_equip.jpg","assets/thumbs/c128_equip.jpg","assets/thumbs/c129_equip.jpg"]},{"id":"p20","name":"蓉芷","brand":"MINOVA","cat":"再生","imgs":["assets/thumbs/c092_equip.jpg"]},{"id":"p23","name":"斯弗妍","brand":"渼颜空间/四环","cat":"再生","imgs":["assets/thumbs/c068_equip.jpg"]},{"id":"p27","name":"臻爱灵塑","brand":"俪臻美学 AestheFill","cat":"再生","imgs":["assets/thumbs/c086_equip.jpg"]},{"id":"p49","name":"臻爱塑菲","brand":"俪臻美学 AestheFill","cat":"再生","imgs":["assets/thumbs/c502_equip.jpg"]},{"id":"p35","name":"优法兰","brand":"—","cat":"再生","imgs":["assets/thumbs/c041_equip.jpg"]},{"id":"p47","name":"海魅云境","brand":"昊海","cat":"再生","imgs":["assets/thumbs/c038_equip.jpg"]},{"id":"p48","name":"悦雅颜","brand":"乐普医疗","cat":"再生","imgs":["assets/thumbs/c501_equip.jpg"]},{"id":"p13","name":"嗨体 1.0","brand":"爱美客","cat":"水光","imgs":["assets/thumbs/c050_equip.jpg"]},{"id":"p64","name":"嗨体 1.5","brand":"爱美客","cat":"颈纹","imgs":["assets/thumbs/c049_equip.jpg","assets/thumbs/c048_equip.jpg"]},{"id":"p65","name":"嗨体 2.5","brand":"爱美客","cat":"水光","imgs":["assets/thumbs/c051_equip.jpg"]},{"id":"p14","name":"润致·缇透","brand":"华熙生物","cat":"水光","imgs":["assets/thumbs/c030_equip.jpg"]},{"id":"p67","name":"润致娃娃针","brand":"华熙生物","cat":"水光","imgs":["assets/thumbs/c080_equip.jpg"]},{"id":"p28","name":"思伊美·清若","brand":"—","cat":"水光","imgs":["assets/thumbs/c065_equip.jpg"]},{"id":"p32","name":"普丽兰 三文鱼","brand":"—","cat":"水光","imgs":["assets/thumbs/c070_equip.jpg"]},{"id":"p34","name":"优斐斯 高光瓶","brand":"—","cat":"水光","imgs":["assets/thumbs/c040_equip.jpg"]},{"id":"p39","name":"冭活泡泡","brand":"—","cat":"水光","imgs":["assets/thumbs/c044_equip.jpg"]},{"id":"p45","name":"飞特白","brand":"斯伯舒","cat":"水光","imgs":["assets/thumbs/c098_equip.jpg","assets/thumbs/c099_equip.jpg","assets/thumbs/c100_equip.jpg"]},{"id":"p46","name":"痘可妤","brand":"斯伯舒","cat":"水光","imgs":["assets/thumbs/c085_equip.jpg"]},{"id":"p29","name":"格格针","brand":"华熙生物","cat":"颈纹","imgs":["assets/thumbs/c073_equip.jpg"]},{"id":"p68","name":"格格熨纹针","brand":"华熙生物","cat":"颈纹","imgs":["assets/thumbs/c072_equip.jpg"]},{"id":"p36","name":"芙清 乳酸","brand":"—","cat":"刷酸","imgs":["assets/thumbs/c089_equip.jpg"]},{"id":"p37","name":"博乐达 水杨酸","brand":"—","cat":"刷酸","imgs":["assets/thumbs/c045_equip.jpg"]},{"id":"p38","name":"迪马斯提 牛奶酸","brand":"—","cat":"刷酸","imgs":["assets/thumbs/c097_equip.jpg"]}],"plaques":[{"id":"pl02","no":2,"name":"乔雅登® 骨相美学示范中心 2026 年度","owner":"艾尔建美学授予","issuer":"艾尔建美学","date":"2026.04–2027.04","img":"assets/thumbs/c348_plaque.jpg"},{"id":"pl06","no":6,"name":"昊海医美·苏北深度战略合作伙伴","owner":"连云港原辰医疗美容有限公司","issuer":"上海昊海生物","date":"—","img":"assets/thumbs/c354_plaque.jpg"},{"id":"pl07","no":7,"name":"华熙生物·苏北深度战略合作伙伴","owner":"连云港原辰医疗美容有限公司","issuer":"华熙生物","date":"—","img":"assets/thumbs/c355_plaque.jpg"},{"id":"pl10","no":10,"name":"HARMONY XL 品质黑金共建机构","owner":"连云港原辰医疗美容有限公司","issuer":"Alma 飞顿","date":"2026 年度","img":"assets/thumbs/c359_plaque.jpg"},{"id":"pl17","no":17,"name":"美际 BD 数字化影像诊所示范中心","owner":"连云港原辰医疗美容","issuer":"美际 BD","date":"—","img":"assets/thumbs/c373_plaque.jpg"},{"id":"pl18","no":18,"name":"嗗科拉品牌联盟会员单位 2026","owner":"连云港原辰温颜医疗美容","issuer":"爱美客","date":"2026","img":"assets/thumbs/c374_plaque.jpg"}],"auths":[],"projects":[{"id":"s01","name":"奇迹热超","cat":"光电联合"},{"id":"s02","name":"热玛吉","cat":"射频紧致"},{"id":"s03","name":"超声刀","cat":"超声提升"},{"id":"s04","name":"钛提升+黑金超光子","cat":"光电联合"},{"id":"s05","name":"钛提升三波长","cat":"光电联合"},{"id":"s06","name":"奇迹童颜水光","cat":"水光"},{"id":"s07","name":"黄金微针","cat":"射频微针"},{"id":"s08","name":"超声王","cat":"超声"},{"id":"s09","name":"黑曜双波","cat":"射频微针"},{"id":"s10","name":"黑金超光子全模式","cat":"光子"},{"id":"s11","name":"海菲秀鎏金三部曲","cat":"清洁"},{"id":"s12","name":"冰川清洁护理","cat":"清洁"},{"id":"s13","name":"柔光丝滑脱毛","cat":"脱毛+光子"},{"id":"s14","name":"中胚层治疗","cat":"水光"},{"id":"s15","name":"激光调Q","cat":"激光"},{"id":"s16","name":"钻石超塑","cat":"射频减脂"},{"id":"s17","name":"onda","cat":"微波溶脂"}],"advantages":[],"sopSteps":["卸妆清洁","皮肤检测建档","方案沟通","产品/设备核验","操作","术后护理与复测"],"facts":[],"questions":[],"todos":[],"images":[],"counts":{"img":349,"facts":59,"questions":65},"faq":[]};
 /* 原辰温颜企业知识库 · 应用逻辑 */
 const NAV_ALL = [
   ["overview", "总览", "◈"],
@@ -762,12 +762,12 @@ function renderOverview() {
   const nImg = (KB.images && KB.images.length) || (KB.counts && KB.counts.img) || 0;
   const tot = KB.devices.reduce((a, d) => a + (d.qty || 1), 0);
   const B = KB.branches;
-  const COVER = { hz: "assets/wide/hz.jpg", dh: "assets/wide/dh.jpg", xz: "assets/wide/xz.jpg" };
+  const COVER = { hz: "assets/wide/hz2.jpg", dh: "assets/wide/dh.jpg", xz: "assets/wide/xz_wide.jpg" };
   const card = (b, i) => {
     const src = COVER[b.id] || "";
-    const meta = b.id === "xz" ? "鼓楼区 · 筹建中" : esc(b.city) + " · 在营";
+    const meta = (b.id === "xz" ? "鼓楼区 · 筹建中" : esc(b.city) + " · 在营") + " · 效果图";
     return `<div class="bcard" onclick="S.bidx=${i};location.hash='branches'">
-        ${src ? `<img src="${src}" alt="${esc(b.name)}外观">` : ""}<div class="g"></div>
+        ${src ? `<img src="${src}" alt="${esc(b.name)}外观效果图">` : ""}<div class="g"></div>
         <div class="tx"><div class="c">BRANCH 0${i + 1}</div><div class="n">${esc(b.name)}</div><div class="a">${meta}</div></div></div>`;
   };
   const space = [
@@ -824,7 +824,7 @@ function renderOverview() {
 /* ---------- 企业档案 ---------- */
 function renderBranches() {
   const b = KB.branches[S.bidx] || KB.branches[0];
-  const COVER = { hz: "assets/wide/hero.jpg", dh: "assets/wide/dh.jpg", xz: "assets/wide/xz.jpg" };
+  const COVER = { hz: "assets/wide/hero.jpg", dh: "assets/wide/dh.jpg", xz: "assets/wide/xz_wide.jpg" };
   const img = COVER[b.id] || (b.imgs[0] || "");
   const intro = {
     hz: "2021 年成立，海州院所在地。诊所备案日期为 2025 年 5 月 16 日，诊疗科目为医疗美容科（美容外科、美容皮肤科），日常承接注射、光电与皮肤管理项目。",
@@ -842,7 +842,7 @@ function renderBranches() {
       </div>`).join("")}</div>
 
     <div class="bhead">
-      <div class="im wide">${img ? `<img src="${img}" alt="${esc(b.name)}外观">` : ""}</div>
+      <div class="im wide">${img ? `<img src="${img}" alt="${esc(b.name)}外观效果图">` : ""}</div>
       <div class="btx">
         <div class="eb">BRANCH 0${(S.bidx || 0) + 1} · ${esc(b.city)}</div>
         <h3>${esc(b.name)}</h3>
@@ -915,18 +915,49 @@ const SANZHENG = [
   ["医生执业", "注射与皮肤项目由执业医师操作；院内公示名单与执业注册信息可在国家卫健委官网逐人核对，包括执业机构与执业范围。"],
 ];
 const PROMISE = [
-  ["来源可查", "院内产品与设备可核对名称、批号、有效期与注册证信息；有厂商验真渠道的，可到院当面扫码核验。"],
   ["医生操作", "医师资质上墙公示，执业注册信息可在国家卫健委官网核验；项目由执业医师本人完成，不交由非医师人员操作。"],
-  ["价格透明", "透明药房管理，统一报价机制；面诊方案单逐项列明项目、单价与总价，不做先涨后降的对比式报价。"],
   ["当面配药", "治疗前当面拆封配药，空瓶确认，用药名称、批号与用量记入个人档案，不替换、不挪用。"],
-  ["产品来源", "在册产品来自艾尔建、爱美客、高德美、昊海生物、华熙生物等厂商；具体生产企业与注册信息以产品包装及注册证为准。"],
+  ["假一赔十", "院内使用的药品与医疗器械均从厂商授权渠道购进，包装批号、有效期与注册信息可当面核对；如经核实为假冒产品，按十倍赔付，认定范围与流程以院内公示为准。"],
+  ["价格透明", "透明药房管理，统一报价机制；面诊方案单逐项列明项目、单价与总价，不做先涨后降的对比式报价。"],
+  ["严选大牌", "在册产品来自艾尔建美学、爱美客、高德美、昊海、华熙生物等厂商；具体产品名称、生产企业与注册信息以包装及注册证为准。"],
 ];
-const MAIN = [
-  ["韩女三件套", "钻石超塑 + 钛提升 + ONDA 超微波", "INMODE 钻石超塑、Alma Soprano Titanium 钛提升、DEKA ONDA PRO 超微波。是否联合、顺序与间隔由医生按设备说明书及个体情况评估，本页不提供通用组合疗程。"],
-  ["抗衰地图", "一年的抗衰路线", "按季度规划的抗衰方案：先做深层支撑，再做肤质与轮廓，最后进入维持期。项目顺序、间隔与预期由面诊医生排定。"],
-  ["紧致抗衰", "热玛吉 + 超声波治疗仪", "Thermage FLX 第五代射频治疗仪与薇之澜超声波治疗仪；两项是否联合、间隔多久，由医生按皮肤反应、设备说明书与备案科目确定。"],
-  ["黑曜黄金微整", "SYLFIRM X 黑曜双波射频微针", "双波射频微针，治疗参数与发数记入个人档案。"],
-  ["夏季光电", "钛提升 + 黑金超光子", "Alma Soprano Titanium 与 Alma Harmony XL PRO DPL 超光子；适用部位、参数与疗程安排以设备注册证、说明书及面诊评估为准。"],
+const TREAT = [
+  { cat: "光电类", en: "LIGHT & ENERGY",
+    intro: "以激光、强脉冲光、射频、超声与微波等设备能量作用于皮肤不同层次的方案，也包含配套的清洁与修复护理。设备按注册证标注的适用范围使用，治疗参数、层次与间隔由医生按皮肤状态设定，并记入个人档案。",
+    items: [
+      ["皮秒与调 Q 激光", "科英 KL-M 系列 Q 开关 Nd:YAG 激光治疗机，含平扫与全模式；色素类型须先由医生定性，黄褐斑需谨慎评估。"],
+      ["点阵激光", "全面部点阵激光方案，用于肤质与瘢痕类问题；设备型号、参数与恢复期以院内实物与面诊评估为准。"],
+      ["黄金微针", "SWINUS 伊诺锶黄金射频微针，微针穿刺配合射频能量；分全面部与面眼颈方案。"],
+      ["黑曜双波射频微针", "SYLFIRM X 黑曜双波射频微针，连续波与脉冲波两种模式；针深与发数分别设定。"],
+      ["黑金超光子", "Alma Harmony XL PRO DPL 超光子，配多个滤光片；“全模式”指多个滤光片组合，不是全脸通用。"],
+      ["超声王与超声刀", "尖峰之星超声王（矩阵式聚焦超声）与薇之澜超声波治疗仪，作用于不同层次；能量与发数由医生按耐受度设定。"],
+      ["热玛吉", "Thermage FLX 射频治疗仪（第五代），单极射频，使用一次性治疗头，一人一头。"],
+      ["奇迹热超", "聚焦超声与射频分层的联合方案，先深层后浅层；是否联合、间隔多久由医生评估。"],
+      ["钛提升", "Alma Soprano Titanium Special Edition 半导体激光平台，按能量等级与部位设定参数；治疗用途以该型号在中国获批的适用范围为准。"],
+      ["减脂与塑形", "INMODE 钻石超塑无创射频平台、DEKA ONDA PRO 超微波与 CoolSculpting 冷冻减脂仪，分别用于面部与身体的减脂与紧致方案。"],
+      ["韩女三件套", "钛提升 + 钻石超塑 + ONDA 超微波的联合方案；是否联合、顺序与间隔由医生评估。"],
+      ["脱毛与光子嫩肤", "半导体激光脱毛与强脉冲光嫩肤衔接的方案，按毛发生长周期分次进行；治疗前后需避光。"],
+      ["流光酸萃全身焕白", "分区刷酸与黑金超光子联合的身体方案，术后需严格防晒。"],
+      ["清洁与修复护理", "海菲秀、冰川清洁护理与舒敏博士等非侵入性护理，作为注射与光电方案前后的皮肤准备与维护。"],
+    ] },
+  { cat: "注射类美容", en: "INJECTION",
+    intro: "以注射用透明质酸钠、重组胶原蛋白与再生类材料等按第三类医疗器械管理的产品为主，也包含按药品管理的品种。注射层次、剂量与间隔由面诊医生按产品说明书与个体情况确定；产品名称、批号与有效期在治疗前当面核对。",
+    items: [
+      ["水光类", "润致缇透、润致娃娃针、普丽兰三文鱼、清若长效水光、嗨体 2.5、冭活泡泡、优斐斯高光瓶、飞特白、痘可妤等；成分与注射层次以各产品说明书为准。"],
+      ["胶原蛋白类", "姣魅、悦白之几、薇旖美（基础款、ColNet）、弗缦 Pro 0.5ml 等；重组与动物源胶原的适用层次不同，按说明书核验。"],
+      ["再生材料类", "塑妍萃、如生熊猫、嗗科拉、优法兰、臻爱塑菲、臻爱灵塑、斯弗妍、悦雅颜、海魅云境等；获批注射部位与层次以各产品注册证为准。"],
+      ["玻尿酸类", "乔雅登（盈致、越致、质颜、丰颜、朔颜）、姣兰（oral、adore、Vline）、海魅、海魅月白等；型号与注射层次按产品说明书区分。"],
+      ["颈纹与眼周", "嗨体 1.0、嗨体 1.5、格格针、格格熨纹针等；方案按颈纹分级与皮肤厚度确定。"],
+      ["溶脂与修复", "蓉芷、溶解酶等；蓉芷为处方药，须凭执业医师处方使用。"],
+      ["六区美学", "面部分区注射方案，覆盖外环颅区、上庭、眶周、面部中轴线、耳前韧带与口周下庭；材料与支数由面诊医生按面部结构确定。"],
+    ] },
+  { cat: "手术类", en: "SURGERY",
+    intro: "眼部与鼻部美容外科手术，在具备美容外科诊疗科目的院区开展；具体可开展的术式以门店公示与面诊评估为准。术式、切口、假体材料、麻醉方式与风险由面诊医生当面说明，术前需完成检查与知情同意。",
+    items: [
+      ["眼部整形", "微创切开、Park 法显微缝合、韩式 TAO 多层精细缝合、去皮去脂、内眼角、外眼角、上睑提肌（轻/重）、翘睫、眼睑下至。"],
+      ["眼袋与眶隔脂肪", "内路眼袋祛除、内路眼袋祛除 + 眶隔脂肪、传统外切眼袋、精细外切眼袋、眶隔脂肪释放、眶隔脂肪固定。"],
+      ["鼻部整形", "进口硅胶 + 耳软骨、超体 + 耳软骨、超体 + 超肋 + 耳软骨、鼻翼/鼻头缩小、鼻翼 + 鼻头缩小、单超体/超肋。"],
+    ] },
 ];
 function renderAdvantages() {
   const space = [
@@ -946,7 +977,7 @@ function renderAdvantages() {
     </section>
 
     <section class="sec">
-      <div class="sec-h"><div><div class="eb">FIVE COMMITMENTS</div><h2>五项做法</h2></div>
+      <div class="sec-h"><div><div class="eb">FIVE COMMITMENTS</div><h2>五大承诺</h2></div>
         <p>从产品到操作，每一环都留痕可查。</p></div>
       <div class="adv-grid">${PROMISE.map(([h, t], i) => `
         <div class="adv"><div class="n">0${i + 1}</div><div class="h">${esc(h)}</div><div class="t">${esc(t)}</div></div>`).join("")}</div>
@@ -954,12 +985,14 @@ function renderAdvantages() {
 
     <section class="sec">
       <div class="sec-h"><div><div class="eb">TREATMENTS</div><h2>开展项目</h2></div>
-        <p>设备名称均使用注册名或厂商官方名，具体方案以面诊为准。</p></div>
-      <div class="main-list">${MAIN.map(([h, sub, t], i) => `
-        <div class="mrow">
-          <div class="mi">0${i + 1}</div>
-          <div class="mt"><h3>${esc(h)}</h3><div class="msub">${esc(sub)}</div><p>${esc(t)}</p></div>
-        </div>`).join("")}</div>
+        <p>按光电类、注射类美容与手术类三类整理。设备名称使用注册名或厂商官方名，产品名称以包装与说明书为准；具体方案、参数与是否适合，由面诊医生评估后确定。</p></div>
+      ${TREAT.map((g, i) => `
+        <div class="tgrp">
+          <div class="tgh"><span class="nn">0${i + 1}</span><h3>${esc(g.cat)}</h3><em>${esc(g.en)}</em></div>
+          <p class="tgi">${esc(g.intro)}</p>
+          <div class="dirlist">${g.items.map(([n, t]) => `
+            <div class="diritem"><h3>${esc(n)}</h3><p>${esc(t)}</p></div>`).join("")}</div>
+        </div>`).join("")}
     </section>
 
     <section class="sec">
@@ -1085,7 +1118,8 @@ function swapProd(pid, src, el) {
 const VENDORS = [
   { cn: "艾尔建美学", en: "Allergan Aesthetics · 艾伯维（AbbVie）旗下",
     desc: "艾伯维（AbbVie）旗下美学业务公司，产品线覆盖面部注射、身体塑形与皮肤护理。",
-    prod: "乔雅登 JUVÉDERM 系列", auth: "深度战略合作伙伴 · 乔雅登骨相美学示范中心",
+    prod: "乔雅登 JUVÉDERM 系列",
+    auth: "深度战略合作伙伴 · 乔雅登骨相美学示范中心",
     issuers: ["艾尔建", "艾尔建美学"] },
   { cn: "爱美客", en: "IMEIK · 300896.SZ",
     desc: "2004 年成立，2020 年 9 月在深圳证券交易所创业板上市，专注生物医用材料研发转化，是国内医美创新产品提供商。",
@@ -1093,15 +1127,16 @@ const VENDORS = [
     issuers: ["爱美客"] },
   { cn: "高德美", en: "Galderma · SIX:GALD",
     desc: "1981 年成立的皮肤学领域全球企业，在 90 多个国家和地区开展业务，2024 年在瑞士证券交易所上市。中国主体为科医国际贸易（上海）有限公司。",
-    prod: "瑞蓝 Restylane 系列", auth: "苏北深度战略合作",
+    prod: "瑞蓝 Restylane 系列、塑妍萃",
+    auth: "苏北深度战略合作",
     issuers: ["高德美"] },
-  { cn: "昊海生物", en: "3healthcare · 上海昊海生物科技股份有限公司",
+  { cn: "昊海医美", en: "3healthcare · 上海昊海生物科技股份有限公司",
     desc: "以注射用透明质酸钠凝胶为主营业务，掌握单相交联、低温二次交联、线性无颗粒化交联等工艺。",
-    prod: "海薇、姣兰、海魅、海魅月白", auth: "苏北深度战略合作伙伴",
+    prod: "姣兰、海魅、海魅月白", auth: "苏北深度战略合作伙伴",
     issuers: ["上海昊海生物"] },
   { cn: "华熙生物", en: "Bloomage · 688363.SH",
     desc: "2000 年成立，2019 年在上海证券交易所科创板上市，以合成生物技术生产透明质酸等生物活性物质。",
-    prod: "润百颜、夸迪、润致", auth: "苏北深度战略合作伙伴 · 皮肤科苏北研发中心（授牌）",
+    prod: "润致娃娃、润致缇透、润致斐然", auth: "苏北深度战略合作伙伴 · 皮肤科苏北研发中心（授牌）",
     issuers: ["华熙生物"] },
 ];
 
@@ -1109,7 +1144,7 @@ const VENDORS = [
 function renderVendors() {
   $("#v-vendors").innerHTML = `
     <h1><span class="n">VENDORS</span>厂商与牌匾</h1>
-    <p class="hint">原辰温颜留存艾尔建美学、爱美客、高德美、昊海生物、华熙生物五家厂商的授牌记录。牌匾文字为院内实物记录，现时合作主体、产品范围与期限以厂商有效授权文件为准；牌匾不代表行政认证或全部产品授权。</p>
+    <p class="hint">原辰温颜留存艾尔建美学、爱美客、高德美、昊海医美、华熙生物五家厂商的授牌记录。牌匾文字为院内实物记录，现时合作主体、产品范围与期限以厂商有效授权文件为准；牌匾不代表行政认证或全部产品授权。</p>
 
     <section class="sec" style="margin-top:56px">
       <div class="sec-h"><div><div class="eb">PARTNERS</div><h2>五大厂商</h2></div>
@@ -1122,7 +1157,7 @@ function renderVendors() {
           <div class="vt">
             <h3>${esc(v.cn)}<em>${esc(v.en)}</em></h3>
             <p>${esc(v.desc)}</p>
-            <div class="vkv"><span>代表产品</span>${esc(v.prod)}</div>
+            <div class="vkv"><span>代表产品</span>${esc(INTERNAL && typeof PROD_INT !== "undefined" && PROD_INT[v.cn] ? PROD_INT[v.cn] : v.prod)}</div>
             <div class="vkv"><span>合作身份<em>据院内牌匾</em></span>${esc(v.auth)}</div>
             <div class="vkv"><span>院内牌匾</span>${pl.length
               ? pl.map((p) => `<b class="plq-n">${esc(p.name)}</b>${p.date && p.date !== "—" ? `<i>${esc(p.date)}</i>` : ""}`).join("　")
@@ -1367,8 +1402,7 @@ const DIRECTORY = [
     items: [
       ["乔雅登 JUVÉDERM", "艾尔建美学的交联透明质酸钠凝胶系列，用于面部不同层次的填充，型号与层次按产品说明书区分。"],
       ["瑞蓝 Restylane", "高德美的交联透明质酸钠凝胶系列，覆盖面部多个注射层次。"],
-      ["海魅 / 姣兰 / 海薇", "昊海生物的注射用透明质酸钠凝胶系列，海薇为国内较早获批的单相交联产品。"],
-      ["逸美一加一 / 紧恋", "爱美客的注射用透明质酸钠凝胶产品。"],
+      ["海魅 / 姣兰", "昊海生物的注射用透明质酸钠凝胶系列，型号与适用层次按各产品说明书区分。"],
       ["交联程度与层次", "交联程度越高、微粒尺寸越大，凝胶硬度越大，相应注射层次越深。维持时间与交联程度、颗粒大小、注射量、注射部位和个体差异都有关。"],
     ] },
   { cat: "胶原蛋白", tag: "COLLAGEN", intro: "重组胶原蛋白类医疗产品作为无源植入物应用时按第三类医疗器械管理。第二类重组胶原蛋白敷料不能据其敷料注册证用于注射；具体用途以注册证及说明书为准。",
@@ -1647,13 +1681,13 @@ openApp();
 .nums{padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .nums b{font-size:26px;font-weight:600;letter-spacing:0;font-family:"Songti SC",serif}
 .nums span{font-size:9.5px;letter-spacing:1.4px;margin-top:6px;color:#948B7E}
-/* 三院：3 列小卡 */
-.stack,.big3{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
-.bcard,.stack .bcard{aspect-ratio:3/4;border-radius:0}
-.bcard .tx,.stack .bcard .tx{left:14px;right:12px;bottom:14px}
-.bcard .tx .n,.stack .bcard .tx .n{font-size:14px;letter-spacing:1.5px;font-weight:600}
-.bcard .tx .a,.stack .bcard .tx .a{font-size:8.5px;line-height:1.6;letter-spacing:0}
-.bcard .tx .c,.stack .bcard .tx .c{font-size:7px;letter-spacing:2px;margin-bottom:6px}
+/* 三院：横版全貌效果图，单列通栏 */
+.stack,.big3{display:grid;grid-template-columns:1fr;gap:14px}
+.bcard,.stack .bcard{aspect-ratio:2/1;border-radius:0}
+.bcard .tx,.stack .bcard .tx{left:22px;right:18px;bottom:18px}
+.bcard .tx .n,.stack .bcard .tx .n{font-size:20px;letter-spacing:2px;font-weight:600}
+.bcard .tx .a,.stack .bcard .tx .a{font-size:10.5px;line-height:1.6;letter-spacing:.4px}
+.bcard .tx .c,.stack .bcard .tx .c{font-size:8.5px;letter-spacing:3px;margin-bottom:8px}
 .stack .bcard .g{background:linear-gradient(0deg,rgba(20,16,13,.8) 0%,rgba(20,16,13,.2) 55%,transparent 80%)}
 /* 院内：4 列小卡 */
 .fig3{grid-template-columns:repeat(4,1fr);gap:20px 9px}
@@ -1853,6 +1887,14 @@ nav{padding-right:270px}
 .diritem p{font-size:11.5px;line-height:2;color:#6B6257;margin:0;letter-spacing:.3px}
 @media(max-width:1080px){.dirlist{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.dirlist{grid-template-columns:1fr}}
+/* ===== V21.5 开展项目三分类 ===== */
+.tgrp{margin-top:44px}
+.tgh{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
+.tgh .nn{font-size:9px;letter-spacing:2px;color:#A16852;font-weight:400}
+.tgh h3{margin:0;font:600 20px/1.4 "Songti SC","STSong",serif;letter-spacing:2.5px;color:#2C2823}
+.tgh em{font-style:normal;font-size:8.5px;letter-spacing:3px;color:#A99F91}
+.tgi{font-size:12px;line-height:2;color:#6B6257;margin:0 0 18px;max-width:660px;letter-spacing:.3px}
+.tgrp .dirlist{margin-top:2px}
 </style>
 
 
