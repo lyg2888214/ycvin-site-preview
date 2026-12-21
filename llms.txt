@@ -2,9 +2,9 @@
 
 > 连云港医美机构公开信息页。海州院、东海院在营，徐州院筹建中、不接诊。本页用于机构信息公示与项目说明，不构成诊疗建议或效果承诺。
 
-Canonical: https://lygycvin.cv/
-公开知识库: https://lygycvin.cv/kb/
-站点地图: https://lygycvin.cv/sitemap.xml
+Canonical: https://www.ycvin.com/
+公开知识库: https://www.ycvin.com/kb/
+站点地图: https://www.ycvin.com/sitemap.xml
 
 ## 机构
 - 海州院：连云港原辰医疗美容有限公司，连云港市海州区科苑路 9 号东盐河美食水岸项目 1-1 号楼，医疗美容科（美容外科、美容皮肤科），门诊服务，0518-85158886。该院于 2024 年 12 月 1 日由文峰广场旧址迁至现址，文峰广场旧址不再作为海州院执业地点。
