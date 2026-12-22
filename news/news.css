@@ -93,6 +93,15 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
 .related h2{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:600}
 .related ul{margin:0;padding-left:1.2em;font-size:13.5px}
 .related li{margin:4px 0}
+/* ===== 视频与引语 ===== */
+.video-wrap{margin:18px 0 8px;background:#000;border:1px solid var(--line);overflow:hidden}
+.video-wrap video{display:block;width:100%;height:auto;background:#000}
+.video-note{margin:8px 0 0!important;font-size:12px!important;line-height:1.75;color:var(--muted)}
+.post-body blockquote{margin:18px 0;padding:14px 18px;border-left:2px solid var(--accent);background:#F3EDE3;color:#4A423B;font-size:14.5px;line-height:1.9}
+.post-body blockquote p{margin:0}
+.source-box{margin:18px 0 8px;padding:14px 16px;border:1px solid var(--line);background:#FBF9F5;font-size:13px;line-height:1.85;color:#5B5147}
+.source-box p{margin:6px 0}
+.source-box a{color:var(--accent)}
 /* ===== 与主站一致的站点页脚 ===== */
 .site-foot{margin:80px 0 0;padding:44px 0 56px;border-top:1px solid var(--line);background:#FBF9F5}
 .sf-in{max-width:820px;margin:0 auto;padding:0 24px}
