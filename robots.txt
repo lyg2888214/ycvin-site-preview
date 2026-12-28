@@ -31,4 +31,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://www.ycvin.com/sitemap.xml
+Sitemap: https://lygycvin.cv/sitemap.xml

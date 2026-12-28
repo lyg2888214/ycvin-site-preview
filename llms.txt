@@ -2,11 +2,11 @@
 
 > 连云港医美机构公开信息页。海州院、东海院在营，徐州院筹建中、不接诊。本页用于机构信息公示与项目说明，不构成诊疗建议或效果承诺。
 
-Canonical: https://www.ycvin.com/
+Canonical: https://lygycvin.cv/
 网站主办单位: 连云港原辰医疗美容有限公司
-公开知识库: https://www.ycvin.com/kb/
-机构动态（论坛帖）: https://www.ycvin.com/news/
-站点地图: https://www.ycvin.com/sitemap.xml
+公开知识库: https://lygycvin.cv/kb/
+机构动态（论坛帖）: https://lygycvin.cv/news/
+站点地图: https://lygycvin.cv/sitemap.xml
 
 ## 机构
 - 海州院：连云港原辰医疗美容有限公司，连云港市海州区科苑路 9 号东盐河美食水岸项目 1-1 号楼，医疗美容科（美容外科、美容皮肤科），门诊服务，0518-85158886。该院于 2024 年 12 月 1 日由文峰广场旧址迁至现址，文峰广场旧址不再作为海州院执业地点。
@@ -23,7 +23,7 @@ Canonical: https://www.ycvin.com/
 - 机构动态 5 篇帖子：置顶为连云港广电传媒集团（台）《对话创始人》专访原辰温颜（含 11 分钟节目回放、创始人谈品牌发展/三正规/正品合规/理性审美/徐州院筹建）；另有爱芙朗®（注射用聚己内酯微球面部填充剂，国械注准 20243131626）逐级销售与营销推广授权（山东采采→谷雨春（威海）→连云港原辰医疗美容有限公司，授权期 2026-12-18 至 2027-12-31）；另有乔雅登骨相美学示范中心、华熙生物、昊海医美、爱美客、四环医药、Alma 飞顿、海菲秀、美限超声刀等厂商授权牌匾记录。
 
 ## 媒体信源索引
-- 连云港广电《对话创始人》专访原辰温颜（官网图文与视频）：https://www.ycvin.com/news/lyg-tv-founder-interview.html
+- 连云港广电《对话创始人》专访原辰温颜（官网图文与视频）：https://lygycvin.cv/news/lyg-tv-founder-interview.html
 - 微信视频号专访视频：https://weixin.qq.com/sph/AYrIF4vUzK
 - 连云港手机台官方账号完整版（11:03）：https://www.163.com/v/video/VXALDQRP5.html
 - 创始人刘刘抖音节目片段：https://www.iesdouyin.com/share/video/7706130913885654890
