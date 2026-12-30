@@ -617,7 +617,7 @@ h1{font-size:37px;letter-spacing:4px}
     <a class="logo" href="#overview" onclick="route('overview');return false"><img src="https://ycvin-d1gl7jf3m70be97f3-1463490745.tcloudbaseapp.com/ycvin-official-assets-v1/assets/logo_dark.png" alt="原辰温颜 YCVIN"></a>
     <div class="sub">ENTERPRISE KNOWLEDGE BASE</div>
   </div>
-  <nav id="nav"><a href="#overview" data-k="overview" class="on"><span class="ic">◈</span><span>总览</span></a><a href="#branches" data-k="branches"><span class="ic">▤</span><span>企业档案</span></a><a href="#advantages" data-k="advantages"><span class="ic">✦</span><span>品牌与优势</span></a><a href="#doctors" data-k="doctors"><span class="ic">◉</span><span>医生团队</span></a><a href="#devices" data-k="devices"><span class="ic">▣</span><span>设备</span></a><a href="#products" data-k="products"><span class="ic">◍</span><span>产品</span></a><a href="#directory" data-k="directory"><span class="ic">❑</span><span>治疗目录</span></a><a href="#vendors" data-k="vendors"><span class="ic">❖</span><span>厂商授权</span></a><a href="#projects" data-k="projects"><span class="ic">⌗</span><span>项目流程</span></a><a href="#faq" data-k="faq"><span class="ic">？</span><span>常见问答</span></a><a href="news/" data-k="news"><span class="ic">◆</span><span>机构动态</span></a></nav>
+  <nav id="nav"><a href="#overview" data-k="overview" class="on"><span class="ic">◈</span><span>总览</span></a><a href="#branches" data-k="branches"><span class="ic">▤</span><span>企业档案</span></a><a href="#advantages" data-k="advantages"><span class="ic">✦</span><span>品牌与优势</span></a><a href="#doctors" data-k="doctors"><span class="ic">◉</span><span>医生团队</span></a><a href="#devices" data-k="devices"><span class="ic">▣</span><span>设备</span></a><a href="#products" data-k="products"><span class="ic">◍</span><span>产品</span></a><a href="#directory" data-k="directory"><span class="ic">❑</span><span>治疗目录</span></a><a href="#vendors" data-k="vendors"><span class="ic">❖</span><span>厂商授权</span></a><a href="#projects" data-k="projects"><span class="ic">⌗</span><span>项目流程</span></a><a href="#faq" data-k="faq"><span class="ic">？</span><span>常见问答</span></a><a href="news/" data-k="news"><span class="ic">◆</span><span>机构动态</span></a><a href="kb/"><span class="ic">▦</span><span>公开知识库</span></a></nav>
   <div class="side-foot">
     数据更新至 2026-12-30<br>
     图片 349 张 · 问答 57 条 · 三院档案<br>
@@ -2729,7 +2729,8 @@ function openApp() {
 /* ---------- 导航 ---------- */
 function renderNav() {
   $("#nav").innerHTML = NAV.map(([k, n, ic]) =>
-    `<a href="${k === "news" ? "news/" : "#" + k}" data-k="${k}"><span class="ic">${ic}</span><span>${n}</span></a>`).join("");
+    `<a href="${k === "news" ? "news/" : "#" + k}" data-k="${k}"><span class="ic">${ic}</span><span>${n}</span></a>`).join("") +
+    `<a href="kb/"><span class="ic">▦</span><span>公开知识库</span></a>`;
 }
 function route(k) {
   if (!NAV.some((n) => n[0] === k)) k = "overview";
