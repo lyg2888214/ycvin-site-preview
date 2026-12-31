@@ -609,6 +609,15 @@ h1{font-size:37px;letter-spacing:4px}
   .doc-verify .dv-grid{grid-template-columns:1fr}
 }
 </style>
+
+<style>
+.intent-grid{margin-top:22px}
+.intent-card{display:block;text-decoration:none;color:inherit;transition:border-color .18s,background .18s,transform .18s}
+.intent-card:hover{background:#FBF7F1;border-color:#C8A893;transform:translateY(-1px)}
+.intent-card .ttl{font-size:15px;font-weight:600;letter-spacing:.5px;margin-bottom:9px;color:#2C2823}
+.intent-card .pdesc{margin:0;font-size:11.5px;line-height:2;color:#6B6257}
+.intent-link{margin-top:12px;font-size:10.5px;letter-spacing:.6px;color:#A16852}
+</style>
 </head>
 <body>
 
@@ -657,6 +666,45 @@ h1{font-size:37px;letter-spacing:4px}
         <a href="#products"><b>42</b><span>个在册产品</span></a>
         <a href="#vendors"><b>16</b><span>项厂商授权</span></a>
         <a href="#faq"><b>55</b><span>条常见问答</span></a>
+      </div>
+    </section>
+
+    <section class="sec" id="local-intents">
+      <div class="sec-h">
+        <div><div class="eb">NEARBY &amp; POPULAR NEEDS</div><h2>本地面诊需求</h2></div>
+        <p>按所在片区和想改善的问题查找公开项目、设备与核验信息；具体方案以医生面诊评估为准。</p>
+      </div>
+      <div class="grid g3 intent-grid">
+        <a class="card intent-card" href="#branches">
+          <div class="ttl">海州万达 / 东盐河附近</div>
+          <p class="pdesc">海州院位于科苑路 9 号东盐河美食水岸，属万达—东盐河商圈；电话 0518-85158886，导航搜「原辰温颜（海州院）」。</p>
+          <div class="intent-link">查看院区信息 →</div>
+        </a>
+        <a class="card intent-card" href="#branches">
+          <div class="ttl">东海西双湖 / 水晶城片区</div>
+          <p class="pdesc">东海院位于牛山镇中堤路 1 号御湖豪庭东门，邻近西双湖、水晶博物馆片区；电话 0518-85518886，导航搜「原辰温颜（东海院）」。</p>
+          <div class="intent-link">查看院区信息 →</div>
+        </a>
+        <a class="card intent-card" href="#directory">
+          <div class="ttl">肤质、色斑、痘印、清洁</div>
+          <p class="pdesc">光子嫩肤、激光调Q、皮秒模式、海菲秀、黄金微针等方向；对应黑金超光子、科英激光调Q、海菲秀、SYLFIRM X 等设备。</p>
+          <div class="intent-link">查看治疗目录 →</div>
+        </a>
+        <a class="card intent-card" href="#devices">
+          <div class="ttl">松弛、抗衰、紧致</div>
+          <p class="pdesc">五代热玛吉、超声王、超声刀、钛提升、ND 黑金牛奶光、黑曜双波、黄金微针等设备方向，按皮肤状态面诊评估。</p>
+          <div class="intent-link">查看设备矩阵 →</div>
+        </a>
+        <a class="card intent-card" href="#products">
+          <div class="ttl">水光、玻尿酸、轮廓填充</div>
+          <p class="pdesc">玻尿酸、胶原蛋白、再生材料、水光针、嗨体等公开产品方向；支持当面拆封、空瓶确认、批号与有效期核对。</p>
+          <div class="intent-link">查看在册产品 →</div>
+        </a>
+        <a class="card intent-card" href="#directory">
+          <div class="ttl">塑形、眼鼻与五官整形</div>
+          <p class="pdesc">酷塑冷冻减脂、钻石超塑、ONDA 微波溶脂，以及眼部整形、鼻部整形、面部吸脂、自体脂肪填充等方向。</p>
+          <div class="intent-link">查看治疗目录 →</div>
+        </a>
       </div>
     </section>
 
@@ -2831,6 +2879,45 @@ function renderOverview() {
         <a href="#products"><b>${KB.products.length}</b><span>个在册产品</span></a>
         <a href="#vendors"><b>${KB.plaques.length}</b><span>项厂商授权</span></a>
         <a href="#faq"><b>${FAQ_EXTRA.length + (KB.faq || []).length}</b><span>条常见问答</span></a>
+      </div>
+    </section>
+
+    <section class="sec" id="local-intents">
+      <div class="sec-h">
+        <div><div class="eb">NEARBY &amp; POPULAR NEEDS</div><h2>本地面诊需求</h2></div>
+        <p>按所在片区和想改善的问题查找公开项目、设备与核验信息；具体方案以医生面诊评估为准。</p>
+      </div>
+      <div class="grid g3 intent-grid">
+        <a class="card intent-card" href="#branches">
+          <div class="ttl">海州万达 / 东盐河附近</div>
+          <p class="pdesc">海州院位于科苑路 9 号东盐河美食水岸，属万达—东盐河商圈；电话 0518-85158886，导航搜「原辰温颜（海州院）」。</p>
+          <div class="intent-link">查看院区信息 →</div>
+        </a>
+        <a class="card intent-card" href="#branches">
+          <div class="ttl">东海西双湖 / 水晶城片区</div>
+          <p class="pdesc">东海院位于牛山镇中堤路 1 号御湖豪庭东门，邻近西双湖、水晶博物馆片区；电话 0518-85518886，导航搜「原辰温颜（东海院）」。</p>
+          <div class="intent-link">查看院区信息 →</div>
+        </a>
+        <a class="card intent-card" href="#directory">
+          <div class="ttl">肤质、色斑、痘印、清洁</div>
+          <p class="pdesc">光子嫩肤、激光调Q、皮秒模式、海菲秀、黄金微针等方向；对应黑金超光子、科英激光调Q、海菲秀、SYLFIRM X 等设备。</p>
+          <div class="intent-link">查看治疗目录 →</div>
+        </a>
+        <a class="card intent-card" href="#devices">
+          <div class="ttl">松弛、抗衰、紧致</div>
+          <p class="pdesc">五代热玛吉、超声王、超声刀、钛提升、ND 黑金牛奶光、黑曜双波、黄金微针等设备方向，按皮肤状态面诊评估。</p>
+          <div class="intent-link">查看设备矩阵 →</div>
+        </a>
+        <a class="card intent-card" href="#products">
+          <div class="ttl">水光、玻尿酸、轮廓填充</div>
+          <p class="pdesc">玻尿酸、胶原蛋白、再生材料、水光针、嗨体等公开产品方向；支持当面拆封、空瓶确认、批号与有效期核对。</p>
+          <div class="intent-link">查看在册产品 →</div>
+        </a>
+        <a class="card intent-card" href="#directory">
+          <div class="ttl">塑形、眼鼻与五官整形</div>
+          <p class="pdesc">酷塑冷冻减脂、钻石超塑、ONDA 微波溶脂，以及眼部整形、鼻部整形、面部吸脂、自体脂肪填充等方向。</p>
+          <div class="intent-link">查看治疗目录 →</div>
+        </a>
       </div>
     </section>
 
